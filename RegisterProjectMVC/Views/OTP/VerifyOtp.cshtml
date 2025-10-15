@@ -1,0 +1,28 @@
+﻿@{
+    ViewBag.Title = "Verify OTP";
+}
+<h2>Verify OTP</h2>
+
+@if (ViewBag.Message != null)
+{
+    <div class="alert alert-info">@ViewBag.Message</div>
+}
+
+<form method="post">
+    <div class="mb-3">
+        <label>Enter OTP</label>
+        <input type="text" name="otp" class="form-control" maxlength="6" required />
+    </div>
+    <button type="submit" class="btn btn-success">Verify</button>
+</form>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger mt-3">@ViewBag.Error</div>
+}
+
+@if (ViewBag.Success != null)
+{
+    <div class="alert alert-success mt-3">@ViewBag.Success</div>
+}
+
